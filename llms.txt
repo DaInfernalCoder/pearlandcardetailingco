@@ -1,22 +1,16 @@
 # Pearland Mobile Car Detailing Co
 
-> Appointment-based mobile car detailing in Pearland, Texas.
+> Mobile car detailing in Pearland, Texas: interior detailing, exterior hand wash, mobile car wash and headlight polishing. Call or book online.
 
-## Primary pages
-- [Homepage](https://pearlandcardetailingco.us/): Business, service, pricing, process, and contact information.
-- [Services](https://pearlandcardetailingco.us/#services): Interior, exterior, and complete vehicle detailing options.
-- [Local service information](https://pearlandcardetailingco.us/#local-detailing): How mobile detailing works in Pearland.
-
-## Verified business facts
-- Business name: Pearland Mobile Car Detailing Co
-- Primary service area: Pearland, Texas
-- Telephone: +1 346-654-6458
-- Service: Appointment-based mobile car detailing
+## Business facts
+- Name: Pearland Mobile Car Detailing Co
+- Address: 11035 County Rd 59, Pearland, TX 77584
+- Phone: +1 346-654-6458
 - Booking: https://pearlandcardetailingco.us/scheduling
-- Google review profile: https://g.page/r/CcWJlc7ioB5GEBM/review
+- Pricing: Basic Detail $200, Premium Detail $250, Exterior Wash add-on $50
 
-<!-- SEO-NEXT:START -->
-## Expanded pages
+## Pages
+- [Home](https://pearlandcardetailingco.us/)
 - [Services](https://pearlandcardetailingco.us/services/)
 - [Interior Car Detailing](https://pearlandcardetailingco.us/services/interior-car-detailing/)
 - [Exterior Car Detailing](https://pearlandcardetailingco.us/services/exterior-car-detailing/)
@@ -24,4 +18,3 @@
 - [Headlight Restoration & Polishing](https://pearlandcardetailingco.us/services/headlight-restoration/)
 - [About](https://pearlandcardetailingco.us/about/)
 - [Contact](https://pearlandcardetailingco.us/contact/)
-<!-- SEO-NEXT:END -->
