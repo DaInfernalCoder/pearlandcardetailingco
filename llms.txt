@@ -1,20 +1,39 @@
 # Pearland Mobile Car Detailing Co
 
-> Mobile car detailing in Pearland, Texas: interior detailing, exterior hand wash, mobile car wash and headlight polishing. Call or book online.
+> Mobile car detailing in Pearland, Texas, serving Pearland, Manvel, Alvin and Iowa Colony: interior detailing, exterior hand wash, mobile car wash and headlight restoration at your address. Call or book online.
 
 ## Business facts
 - Name: Pearland Mobile Car Detailing Co
 - Address: 11035 County Rd 59, Pearland, TX 77584
 - Phone: +1 346-654-6458
 - Booking: https://pearlandcardetailingco.us/scheduling
+- Services: interior car detailing, exterior car detailing, mobile car wash, headlight restoration
 - Pricing: Basic Detail $200, Premium Detail $250, Exterior Wash add-on $50
+- Service areas: Pearland, Manvel, Alvin, Iowa Colony
 
-## Pages
-- [Home](https://pearlandcardetailingco.us/)
-- [Services](https://pearlandcardetailingco.us/services/)
+## Services
 - [Interior Car Detailing](https://pearlandcardetailingco.us/services/interior-car-detailing/)
 - [Exterior Car Detailing](https://pearlandcardetailingco.us/services/exterior-car-detailing/)
 - [Mobile Car Wash](https://pearlandcardetailingco.us/services/mobile-car-wash/)
 - [Headlight Restoration & Polishing](https://pearlandcardetailingco.us/services/headlight-restoration/)
+
+## Locations
+- [Pearland, TX](https://pearlandcardetailingco.us/locations/pearland-tx/)
+- [Manvel, TX](https://pearlandcardetailingco.us/locations/manvel-tx/)
+- [Alvin, TX](https://pearlandcardetailingco.us/locations/alvin-tx/)
+- [Iowa Colony, TX](https://pearlandcardetailingco.us/locations/iowa-colony-tx/)
+
+## Company
+- [Home](https://pearlandcardetailingco.us/)
 - [About](https://pearlandcardetailingco.us/about/)
+- [Reviews](https://pearlandcardetailingco.us/reviews/)
+- [Gallery](https://pearlandcardetailingco.us/gallery/)
+- [FAQ](https://pearlandcardetailingco.us/faq/)
 - [Contact](https://pearlandcardetailingco.us/contact/)
+
+## Blog
+- [Blog](https://pearlandcardetailingco.us/blog/)
+- [How to remove bugs and tar from car paint without damaging it](https://pearlandcardetailingco.us/blog/remove-bugs-tar-car-paint/)
+- [What a $250 Premium interior detail actually includes](https://pearlandcardetailingco.us/blog/what-premium-interior-detail-includes/)
+- [Protecting your car’s interior from Texas heat](https://pearlandcardetailingco.us/blog/protect-car-interior-texas-heat/)
+- [Returning a leased car: what to clean and what to skip](https://pearlandcardetailingco.us/blog/lease-return-car-detail-checklist/)

@@ -1,5 +1,37 @@
 {
-  "config": {},
+  "config": {
+    "headers": [
+      {
+        "source": "/(.*)",
+        "headers": [
+          {
+            "key": "Strict-Transport-Security",
+            "value": "max-age=31536000; includeSubDomains"
+          },
+          {
+            "key": "X-Content-Type-Options",
+            "value": "nosniff"
+          },
+          {
+            "key": "X-Frame-Options",
+            "value": "SAMEORIGIN"
+          },
+          {
+            "key": "Referrer-Policy",
+            "value": "strict-origin-when-cross-origin"
+          },
+          {
+            "key": "Permissions-Policy",
+            "value": "camera=(), microphone=(), geolocation=()"
+          },
+          {
+            "key": "Content-Security-Policy",
+            "value": "default-src 'self'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https:; connect-src 'self' https://cloudflareinsights.com; frame-ancestors 'self'; base-uri 'self'; form-action 'self'"
+          }
+        ]
+      }
+    ]
+  },
   "domains": [
     {
       "name": "www.pearlandcardetailingco.us",
@@ -17,8 +49,10 @@
     }
   ],
   "files": [
+    "/3b13cce95ddafda6b13db839f15b74ac.txt",
     "/404.html",
     "/about/index.html",
+    "/assets/apple-touch-icon.png",
     "/assets/favicon.svg",
     "/assets/logo.svg",
     "/assets/pearland-cloth-dry.jpg",
@@ -29,9 +63,38 @@
     "/assets/pearland-polishing-red.jpg",
     "/assets/pearland-pressure-wash.jpg",
     "/assets/pearland-sponge-wash.jpg",
+    "/blog/index.html",
+    "/blog/lease-return-car-detail-checklist/index.html",
+    "/blog/protect-car-interior-texas-heat/index.html",
+    "/blog/remove-bugs-tar-car-paint/index.html",
+    "/blog/what-premium-interior-detail-includes/index.html",
     "/contact/index.html",
+    "/faq/index.html",
+    "/gallery/index.html",
     "/index.html",
     "/llms.txt",
+    "/locations/alvin-tx/exterior-car-detailing-alvin/index.html",
+    "/locations/alvin-tx/headlight-restoration-alvin/index.html",
+    "/locations/alvin-tx/index.html",
+    "/locations/alvin-tx/interior-car-detailing-alvin/index.html",
+    "/locations/alvin-tx/mobile-car-wash-alvin/index.html",
+    "/locations/index.html",
+    "/locations/iowa-colony-tx/exterior-car-detailing-iowa-colony/index.html",
+    "/locations/iowa-colony-tx/headlight-restoration-iowa-colony/index.html",
+    "/locations/iowa-colony-tx/index.html",
+    "/locations/iowa-colony-tx/interior-car-detailing-iowa-colony/index.html",
+    "/locations/iowa-colony-tx/mobile-car-wash-iowa-colony/index.html",
+    "/locations/manvel-tx/exterior-car-detailing-manvel/index.html",
+    "/locations/manvel-tx/headlight-restoration-manvel/index.html",
+    "/locations/manvel-tx/index.html",
+    "/locations/manvel-tx/interior-car-detailing-manvel/index.html",
+    "/locations/manvel-tx/mobile-car-wash-manvel/index.html",
+    "/locations/pearland-tx/exterior-car-detailing-pearland/index.html",
+    "/locations/pearland-tx/headlight-restoration-pearland/index.html",
+    "/locations/pearland-tx/index.html",
+    "/locations/pearland-tx/interior-car-detailing-pearland/index.html",
+    "/locations/pearland-tx/mobile-car-wash-pearland/index.html",
+    "/reviews/index.html",
     "/robots.txt",
     "/script.js",
     "/services/exterior-car-detailing/index.html",
